@@ -9,5 +9,3 @@ Front-end web developers should focus on engineering unique variations of compat
 ![](https://www.cssreactions.com/assets/images/download.jpg)
 
 ***
-
-Content dependent naming patterns form a dependency between HTML and its presentation. Applying a content independent naming pattern, in a multi-class syntax, will modify the presentation without the need to add or change existing CSS.
