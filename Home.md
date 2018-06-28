@@ -1,11 +1,13 @@
-![](https://www.cssreactions.com/assets/images/download.jpg)
-
-***
-
 ## **CSS REACTIONS**
 ### Function object orientated web development framework
 
 A postmodern front-end web development approach that is based on an extrapolation of the W3C Visual Formatting Model and expressed in component orientated and function orientated naming conventions.
+
+![](https://www.cssreactions.com/assets/images/download.jpg)
+
+***
+
+
 
 Content dependent naming patterns form a dependency between HTML and its presentation. Applying a content independent naming pattern, in a multi-class syntax, will modify the presentation without the need to add or change existing CSS.
 
